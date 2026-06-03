@@ -1,0 +1,44 @@
+{
+    "name": "paulemich/azure-service-bus",
+    "description": "Framework-agnostic PHP client for the Azure Service Bus REST API (send, peek-lock receive, complete, abandon, schedule, counts) with SAS authentication.",
+    "keywords": [
+        "azure",
+        "service-bus",
+        "asb",
+        "queue",
+        "rest"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Paul Emich"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6",
+        "pestphp/pest": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PaulEmich\\AzureServiceBus\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PaulEmich\\AzureServiceBus\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
